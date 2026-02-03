@@ -1,0 +1,27 @@
+body{
+    margin: 0;
+}
+header img{
+    height: 100px;
+}
+nav{
+    margin-top: 10px;
+}
+nav a{
+    text-decoration: none;
+    color: #562F00;
+    font-size: 25px;
+    padding: 5px 15px;
+    font-family: 'Bodoni Moda SC';
+    &:hover{
+        color: #254F22;
+    }
+}
+header{
+    text-align: center;
+    box-shadow: 0px 0px 5px;
+    background-color: #FFCE99;
+}
+nav{
+    padding: 10px;
+}
